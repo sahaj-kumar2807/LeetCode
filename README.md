@@ -14,6 +14,7 @@ LeetCode Submissions
 ## Array
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/sahaj-kumar2807/LeetCode/tree/master/0162-find-peak-element) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sahaj-kumar2807/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sahaj-kumar2807/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1672-richest-customer-wealth](https://github.com/sahaj-kumar2807/LeetCode/tree/master/1672-richest-customer-wealth) |
@@ -28,6 +29,7 @@ LeetCode Submissions
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/sahaj-kumar2807/LeetCode/tree/master/0162-find-peak-element) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sahaj-kumar2807/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Ternary Search
 |  |
